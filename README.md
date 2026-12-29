@@ -5,8 +5,7 @@ result got worse.**
 
 > **Simulated client, synthetic data.** The runs are real: Claude Haiku 5.5, three runs for each question, on October 14 and 15, 2026.
 
-**Demo video:** [a walk through the production and handoff documents](https://vamsialla.com/projects/production-and-handoff.html#demo)
-(AI-narrated, for Stages 4 and 5). It was made before this page, so it does not show it.
+**Demo video:** [what was fixed, and what got worse](https://vamsialla.com/projects/production-and-handoff.html#demo-stage-4) (2:48, AI-narrated, with captions).
 
 **Live app:** [Production Results Explorer](https://stage4-deployment-explorer.streamlit.app/) (free hosting: may take about 30 seconds to wake). It is read-only and calls no model.
 
