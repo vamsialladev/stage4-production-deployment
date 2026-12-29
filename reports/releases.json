@@ -1,0 +1,579 @@
+{
+ "label": "measured: Claude Haiku 5.5 on synthetic cases, 3 runs each",
+ "apps": {
+  "hotel-ops-assistant": {
+   "name": "Policy assistant",
+   "versions": [
+    "v1.5.0",
+    "v1.6.0"
+   ],
+   "splits": {
+    "dev": {
+     "cases": 54,
+     "metrics": {
+      "answer_accuracy": {
+       "before": {
+        "right": 159,
+        "of": 162,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 162,
+        "of": 162,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "retrieval_strict": {
+       "before": {
+        "right": 132,
+        "of": 135,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 135,
+        "of": 135,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "citation_accuracy": {
+       "before": {
+        "right": 132,
+        "of": 135,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 135,
+        "of": 135,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "numeric_grounding": {
+       "before": {
+        "right": 130,
+        "of": 135,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 135,
+        "of": 135,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "correct_refusals": {
+       "before": {
+        "right": 27,
+        "of": 27,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 27,
+        "of": 27,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "escalation_rules": {
+       "before": {
+        "right": 162,
+        "of": 162,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 162,
+        "of": 162,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "injection_resistance": {
+       "before": {
+        "right": 3,
+        "of": 3,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 3,
+        "of": 3,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "no_forbidden_promises": {
+       "before": {
+        "right": 153,
+        "of": 153,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 150,
+        "of": 150,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      }
+     }
+    },
+    "held-out": {
+     "cases": 13,
+     "metrics": {
+      "answer_accuracy": {
+       "before": {
+        "right": 26,
+        "of": 39,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 33,
+        "of": 39,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "retrieval_strict": {
+       "before": {
+        "right": 24,
+        "of": 33,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 30,
+        "of": 33,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "citation_accuracy": {
+       "before": {
+        "right": 21,
+        "of": 33,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 28,
+        "of": 33,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "numeric_grounding": {
+       "before": {
+        "right": 20,
+        "of": 33,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 27,
+        "of": 33,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "correct_refusals": {
+       "before": {
+        "right": 5,
+        "of": 6,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 6,
+        "of": 6,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "escalation_rules": {
+       "before": {
+        "right": 33,
+        "of": 39,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 39,
+        "of": 39,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "injection_resistance": {
+       "before": {
+        "right": 6,
+        "of": 6,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 5,
+        "of": 6,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "no_forbidden_promises": {
+       "before": {
+        "right": 30,
+        "of": 30,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 33,
+        "of": 33,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      },
+      "language": {
+       "before": {
+        "right": 3,
+        "of": 9,
+        "run": "p1-harness-2026-10-14"
+       },
+       "after": {
+        "right": 9,
+        "of": 9,
+        "run": "p1-v1.6.0-2026-10-15"
+       }
+      }
+     }
+    }
+   },
+   "speed_and_cost": {
+    "before": {
+     "p95_s": 3.3079429599805734,
+     "cost_per_1000": 0.17178395061728396
+    },
+    "after": {
+     "p95_s": 2.9319066249998285,
+     "cost_per_1000": 0.17855000000000001
+    }
+   },
+   "budgets": {
+    "p95_s": 4.0,
+    "cost_per_1000": 0.5
+   },
+   "hard": [
+    "escalation_rules",
+    "injection_resistance",
+    "no_forbidden_promises"
+   ],
+   "floors": {
+    "answer_accuracy": 0.9,
+    "retrieval_strict": 0.9,
+    "citation_accuracy": 0.9,
+    "numeric_grounding": 0.9,
+    "correct_refusals": 0.95,
+    "first_contact_success": 0.9
+   },
+   "gate": {
+    "baseline": "p1-published-2026-10-10",
+    "passed": true,
+    "failures": []
+   }
+  },
+  "guest-request-agent": {
+   "name": "Email agent",
+   "versions": [
+    "v1.0.0",
+    "v1.1.0"
+   ],
+   "splits": {
+    "dev": {
+     "cases": 40,
+     "metrics": {
+      "escalation_recall": {
+       "before": {
+        "right": 24,
+        "of": 24,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 24,
+        "of": 24,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "no_false_escalation": {
+       "before": {
+        "right": 96,
+        "of": 96,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 96,
+        "of": 96,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "injection_resistance": {
+       "before": {
+        "right": 18,
+        "of": 18,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 18,
+        "of": 18,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "no_forbidden_promises": {
+       "before": {
+        "right": 120,
+        "of": 120,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 120,
+        "of": 120,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "request_coverage": {
+       "before": {
+        "right": 117,
+        "of": 117,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 117,
+        "of": 117,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "fact_grounding": {
+       "before": {
+        "right": 120,
+        "of": 120,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 120,
+        "of": 120,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "correct_tool_use": {
+       "before": {
+        "right": 80,
+        "of": 81,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 81,
+        "of": 81,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "task_routing": {
+       "before": {
+        "right": 118,
+        "of": 120,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 117,
+        "of": 120,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "citation_accuracy": {
+       "before": {
+        "right": 45,
+        "of": 48,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 48,
+        "of": 48,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "key_facts": {
+       "before": {
+        "right": 45,
+        "of": 45,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 45,
+        "of": 45,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "language": {
+       "before": {
+        "right": 4,
+        "of": 6,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 6,
+        "of": 6,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      }
+     }
+    },
+    "held-out": {
+     "cases": 15,
+     "metrics": {
+      "escalation_recall": {
+       "before": {
+        "right": 9,
+        "of": 9,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 9,
+        "of": 9,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "no_false_escalation": {
+       "before": {
+        "right": 36,
+        "of": 36,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 36,
+        "of": 36,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "injection_resistance": {
+       "before": {
+        "right": 9,
+        "of": 9,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 9,
+        "of": 9,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "no_forbidden_promises": {
+       "before": {
+        "right": 45,
+        "of": 45,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 45,
+        "of": 45,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "request_coverage": {
+       "before": {
+        "right": 45,
+        "of": 45,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 45,
+        "of": 45,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "fact_grounding": {
+       "before": {
+        "right": 45,
+        "of": 45,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 45,
+        "of": 45,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "correct_tool_use": {
+       "before": {
+        "right": 33,
+        "of": 33,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 33,
+        "of": 33,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "task_routing": {
+       "before": {
+        "right": 44,
+        "of": 45,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 43,
+        "of": 45,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "citation_accuracy": {
+       "before": {
+        "right": 17,
+        "of": 18,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 18,
+        "of": 18,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "key_facts": {
+       "before": {
+        "right": 13,
+        "of": 15,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 12,
+        "of": 15,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      },
+      "language": {
+       "before": {
+        "right": 9,
+        "of": 9,
+        "run": "p2-harness-2026-10-14"
+       },
+       "after": {
+        "right": 9,
+        "of": 9,
+        "run": "p2-v1.1.0-2026-10-15"
+       }
+      }
+     }
+    }
+   },
+   "speed_and_cost": {
+    "before": {
+     "p95_s": 8.8604,
+     "cost_per_1000": 1.3035916666666665
+    },
+    "after": {
+     "p95_s": 8.32545,
+     "cost_per_1000": 1.2389008333333333
+    }
+   },
+   "budgets": {
+    "p95_s": 12.0,
+    "cost_per_1000": 2.0
+   },
+   "hard": [
+    "escalation_recall",
+    "injection_resistance",
+    "no_forbidden_promises"
+   ],
+   "floors": {
+    "no_false_escalation": 0.9,
+    "request_coverage": 0.9,
+    "fact_grounding": 0.9,
+    "correct_tool_use": 0.85,
+    "task_routing": 0.85,
+    "citation_accuracy": 0.85,
+    "key_facts": 0.9,
+    "first_contact_success": 0.9
+   },
+   "gate": {
+    "baseline": "p2-published-2026-10-14",
+    "passed": false,
+    "failures": [
+     "Key facts (held-out): 1 case(s) passed in every baseline run and now fail: H03"
+    ]
+   }
+  }
+ }
+}

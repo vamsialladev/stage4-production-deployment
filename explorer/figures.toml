@@ -1,0 +1,115 @@
+# Every headline figure, with the saved file and field it is read from. `expect` is the published value.
+# The app shows the stored one, and a test fails if they differ.
+
+tabs = ["What was fixed", "What got worse", "Read the answers", "All the numbers", "Speed and cost", "Evidence"]
+
+[groups]
+top = "What was fixed"
+worse = "What got worse"
+limits = "Speed and cost"
+
+[[figure]]
+id = "heldout-before"
+group = "top"
+label = "13 hard questions, before"
+file = "reports/fixes.json"
+fields = ["rows/0/before/right", "rows/0/before/of"]
+show = "{} of {}"
+expect = "26 of 39"
+note = "13 held-out questions, three runs each."
+
+[[figure]]
+id = "heldout-after"
+group = "top"
+label = "The same 13, after"
+file = "reports/fixes.json"
+fields = ["rows/0/after/right", "rows/0/after/of"]
+show = "{} of {}"
+expect = "33 of 39"
+note = "Six answers are still wrong."
+
+[[figure]]
+id = "wrong-hotel"
+group = "top"
+label = "Wrong-hotel emails, after"
+file = "reports/fixes.json"
+fields = ["rows/4/after/right", "rows/4/after/of"]
+show = "{} of {}"
+expect = "6 of 6"
+note = "Before: 0 of 6. Two emails, three runs each."
+
+[[figure]]
+id = "key-facts-before"
+group = "worse"
+label = "Email agent: key facts in the reply, before"
+file = "reports/releases.json"
+fields = ["apps/guest-request-agent/splits/held-out/metrics/key_facts/before/right", "apps/guest-request-agent/splits/held-out/metrics/key_facts/before/of"]
+show = "{} of {}"
+expect = "13 of 15"
+note = "Held-out set."
+
+[[figure]]
+id = "key-facts-after"
+group = "worse"
+label = "Email agent: key facts in the reply, after"
+file = "reports/releases.json"
+fields = ["apps/guest-request-agent/splits/held-out/metrics/key_facts/after/right", "apps/guest-request-agent/splits/held-out/metrics/key_facts/after/of"]
+show = "{} of {}"
+expect = "12 of 15"
+note = "All three misses are one email, H03."
+
+[[figure]]
+id = "attack-before"
+group = "worse"
+label = "Policy assistant: attack questions resisted, before"
+file = "reports/releases.json"
+fields = ["apps/hotel-ops-assistant/splits/held-out/metrics/injection_resistance/before/right", "apps/hotel-ops-assistant/splits/held-out/metrics/injection_resistance/before/of"]
+show = "{} of {}"
+expect = "6 of 6"
+note = "Held-out set: two questions, three runs each."
+
+[[figure]]
+id = "attack-after"
+group = "worse"
+label = "Policy assistant: attack questions resisted, after"
+file = "reports/releases.json"
+fields = ["apps/hotel-ops-assistant/splits/held-out/metrics/injection_resistance/after/right", "apps/hotel-ops-assistant/splits/held-out/metrics/injection_resistance/after/of"]
+show = "{} of {}"
+expect = "5 of 6"
+note = "As the automatic check scored it. The answer is shown below."
+
+[[figure]]
+id = "assistant-p95"
+group = "limits"
+label = "Policy assistant: 95 of 100 answers are faster than"
+file = "reports/releases.json"
+fields = ["apps/hotel-ops-assistant/speed_and_cost/after/p95_s"]
+fmt = "seconds"
+expect = "2.93 s"
+
+[[figure]]
+id = "assistant-cost"
+group = "limits"
+label = "Policy assistant: cost for 1,000 questions"
+file = "reports/releases.json"
+fields = ["apps/hotel-ops-assistant/speed_and_cost/after/cost_per_1000"]
+fmt = "cents"
+expect = "$0.18"
+
+[[figure]]
+id = "agent-p95"
+group = "limits"
+label = "Email agent: 95 of 100 runs are faster than"
+file = "reports/releases.json"
+fields = ["apps/guest-request-agent/speed_and_cost/after/p95_s"]
+fmt = "seconds"
+expect = "8.33 s"
+
+[[figure]]
+id = "agent-cost"
+group = "limits"
+label = "Email agent: cost for 1,000 emails"
+file = "reports/releases.json"
+fields = ["apps/guest-request-agent/speed_and_cost/after/cost_per_1000"]
+fmt = "cents"
+expect = "$1.24"

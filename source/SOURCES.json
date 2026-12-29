@@ -1,0 +1,70 @@
+{
+ "files": [
+  {
+   "file": "source/reports/p1-harness-2026-10-14.json",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/reports/p1-harness-2026-10-14.json",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "87489bf0068b31d556d4ba86f8aef5c18ab7d1d91306802b02cd016517a81ad5"
+  },
+  {
+   "file": "source/reports/p1-p4before-2026-10-15.json",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/reports/p1-p4before-2026-10-15.json",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "254e89b09a1a2759196336d4ceab61ebf914afd450933a6a324898ec879aa44c"
+  },
+  {
+   "file": "source/reports/p1-v1.6.0-2026-10-15.json",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/reports/p1-v1.6.0-2026-10-15.json",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "fd9b8f85484b6945932bc6b043adaea241e53253077359c9b47f568ff39e5789"
+  },
+  {
+   "file": "source/reports/p2-published-2026-10-14.json",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/reports/p2-published-2026-10-14.json",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "a36f79172579abd77490a162ebad78d8f16edd88258c1810cbd93ab6f8e35b33"
+  },
+  {
+   "file": "source/reports/p2-harness-2026-10-14.json",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/reports/p2-harness-2026-10-14.json",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "d8612075a0cac823801bf81b609a4800baf15c6ec3a8d362be29bc9274c69564"
+  },
+  {
+   "file": "source/reports/p2-p4before-2026-10-15.json",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/reports/p2-p4before-2026-10-15.json",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "15831fd0f94a934c732f67d0d099fcddfe1fc1de9a7e7cfd71639d5ffbb71e5b"
+  },
+  {
+   "file": "source/reports/p2-v1.1.0-2026-10-15.json",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/reports/p2-v1.1.0-2026-10-15.json",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "59d96700283362fbea4d34618eef40d11e401435aa58b716f0ccdd92a9a46176"
+  },
+  {
+   "file": "source/runs/p1-p4before-2026-10-15.jsonl",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/runs/p1-p4before-2026-10-15.jsonl",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "83502b506e30aded1f75e4beab648299c4be317716f89cc53ce1992e17b1a61b"
+  },
+  {
+   "file": "source/runs/p1-v1.6.0-2026-10-15.jsonl",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/runs/p1-v1.6.0-2026-10-15.jsonl",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "7760f08eb052e056a4f0cc86cc0459c11ccb9269dde37b0fe7f462f0c3afbda1"
+  },
+  {
+   "file": "source/cases/added.jsonl",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/src/hoteleval/data/cases/added.jsonl",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "b1d4992d51de44f1c8a992a6ee65b225825e7e59da31f1b9d6527bbbf4f7a256"
+  },
+  {
+   "file": "source/gates.toml",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/src/hoteleval/data/gates.toml",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "735b4f33e3eb4f7aecda3ae68a3084b8209259de72d0e37cdd8669c60d061eae"
+  }
+ ]
+}

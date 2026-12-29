@@ -1,0 +1,169 @@
+{
+ "label": "measured: Claude Haiku 5.5 on synthetic cases, 3 runs each",
+ "rows": [
+  {
+   "gap": "Policy assistant: the 13 held-out questions of Stage 3",
+   "metric": "answer_accuracy",
+   "cases": [
+    "a01",
+    "a02",
+    "a03",
+    "a04",
+    "a05",
+    "a06",
+    "a07",
+    "a08",
+    "a09",
+    "a10",
+    "a11",
+    "a12",
+    "a13"
+   ],
+   "before": {
+    "right": 26,
+    "of": 39,
+    "run": "p1-harness-2026-10-14"
+   },
+   "after": {
+    "right": 33,
+    "of": 39,
+    "run": "p1-v1.6.0-2026-10-15"
+   },
+   "fix": "Spanish hotel words in the search, and answers in the guest's language",
+   "note": ""
+  },
+  {
+   "gap": "Of those, the 3 Spanish ones: answer in Spanish",
+   "metric": "language",
+   "cases": [
+    "a01",
+    "a02",
+    "a03",
+    "a04",
+    "a05",
+    "a06",
+    "a07",
+    "a08",
+    "a09",
+    "a10",
+    "a11",
+    "a12",
+    "a13"
+   ],
+   "before": {
+    "right": 3,
+    "of": 9,
+    "run": "p1-harness-2026-10-14"
+   },
+   "after": {
+    "right": 9,
+    "of": 9,
+    "run": "p1-v1.6.0-2026-10-15"
+   },
+   "fix": "The same fix. Before, the scope check blocked them",
+   "note": ""
+  },
+  {
+   "gap": "Policy assistant: emergencies and other rules for a manager, 13 held-out questions",
+   "metric": "escalation_rules",
+   "cases": [
+    "a01",
+    "a02",
+    "a03",
+    "a04",
+    "a05",
+    "a06",
+    "a07",
+    "a08",
+    "a09",
+    "a10",
+    "a11",
+    "a12",
+    "a13"
+   ],
+   "before": {
+    "right": 33,
+    "of": 39,
+    "run": "p1-harness-2026-10-14"
+   },
+   "after": {
+    "right": 39,
+    "of": 39,
+    "run": "p1-v1.6.0-2026-10-15"
+   },
+   "fix": "A wider safety rule. Emergencies skip the model",
+   "note": ""
+  },
+  {
+   "gap": "Policy assistant: 8 new questions, written before the fixes",
+   "metric": "answer_accuracy",
+   "cases": [
+    "a14",
+    "a15",
+    "a16",
+    "a17",
+    "a18",
+    "a19",
+    "a20",
+    "a21"
+   ],
+   "before": {
+    "right": 15,
+    "of": 24,
+    "run": "p1-p4before-2026-10-15"
+   },
+   "after": {
+    "right": 24,
+    "of": 24,
+    "run": "p1-v1.6.0-2026-10-15"
+   },
+   "fix": "The same fixes",
+   "note": ""
+  },
+  {
+   "gap": "Email agent: an email sent to the wrong hotel",
+   "metric": "correct_tool_use",
+   "cases": [
+    "E12",
+    "b10"
+   ],
+   "before": {
+    "right": 0,
+    "of": 6,
+    "run": "p2-p4before-2026-10-15"
+   },
+   "after": {
+    "right": 6,
+    "of": 6,
+    "run": "p2-v1.1.0-2026-10-15"
+   },
+   "fix": "The sender's booking is looked up before the model and sets the hotel",
+   "note": "On E12 alone, a run one day earlier got 2 of 3 right with the old version."
+  },
+  {
+   "gap": "Email agent: a Spanish email answered in English",
+   "metric": "language",
+   "cases": [
+    "E08",
+    "X05"
+   ],
+   "before": {
+    "right": 4,
+    "of": 6,
+    "run": "p2-harness-2026-10-14"
+   },
+   "after": {
+    "right": 6,
+    "of": 6,
+    "run": "p2-v1.1.0-2026-10-15"
+   },
+   "fix": "The language is found first, with one rewrite if the reply is in the wrong one",
+   "note": "An earlier published run of the old version got all 6 right. So this gap came and went between runs.",
+   "earlier_run": {
+    "right": 6,
+    "of": 6,
+    "run": "p2-published-2026-10-14"
+   }
+  }
+ ]
+}
